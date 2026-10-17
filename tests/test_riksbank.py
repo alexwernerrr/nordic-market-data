@@ -1,8 +1,10 @@
-from pathlib import Path
-import pandas as pd
 import json
-from nordic_data.riksbank import json_to_df_parser
+from pathlib import Path
+
+import pandas as pd
+
 from nordic_data.paths import PROJECT_ROOT
+from nordic_data.riksbank import json_to_df_parser
 
 # This is defines here for easier access to the test data
 TEST_DATA_DIR = Path(PROJECT_ROOT / "tests" / "data")

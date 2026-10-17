@@ -1,5 +1,6 @@
 import datetime as dt
-from nordic_data.riksbank import riksbank_data_fetch, json_to_df_parser
+
+from nordic_data.riksbank import json_to_df_parser, riksbank_data_fetch
 
 
 def main() -> None:
