@@ -16,7 +16,7 @@ def json_to_df_parser(observations):
 
     return df
     
-# This function is used ot call the Riksbank API
+# This function is used to call the Riksbank API
 def riksbank_data_fetch(series_id, start_date, end_date):
     
     # This is so that the user knows to enter dates as a string

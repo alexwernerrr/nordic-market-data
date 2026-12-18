@@ -2,8 +2,8 @@ name: Daily update
 
 on:
   # Turn on the schedule once the pipeline works:
-  # schedule:
-  #   - cron: "0 18 * * 1-5"  # 18:00 UTC on weekdays, after Nasdaq Stockholm closes
+  schedule:
+    - cron: "0 18 * * 1-5"  # 18:00 UTC on weekdays, after Nasdaq Stockholm closes
   workflow_dispatch:
 
 permissions:
